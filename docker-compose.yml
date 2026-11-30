@@ -1,0 +1,16 @@
+services:
+  notes-api:
+    build: .
+    container_name: notes-api
+    ports:
+      - "8080:8080"
+    environment:
+      DB_PATH: /data/notes.db
+      LOG_LEVEL: INFO
+      APP_SECRET_KEY: local-dev-secret
+    volumes:
+      - notes_data:/data
+    restart: unless-stopped
+
+volumes:
+  notes_data:
