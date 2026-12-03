@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: notes-api-config
+data:
+  DB_PATH: "/data/notes.db"
+  LOG_LEVEL: "INFO"
